@@ -1,12 +1,561 @@
-/* CSS by Yuliana Robles Lozoya */
-/* Color Palette
-#FFEDE6
-#E8D4D1 
-#FFFFFF
-#000000
-*/
 
-/* GLOBAL (base) MOBILE FIRST*/
+/* =====================================
+   YULIANA ROBLES LOZOYA
+   WEB DEVELOPMENT PORTFOLIO
+===================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap');
+
+:root {
+    --light-gray: #ded5df;
+    --dark-charcoal: #171719;
+    --muted-plum: #39303d;
+    --warm-beige: #eee5ed;
+    --dusty-mauve: #c5afc6;
+    --gray-plum: #655568;
+    --black: #171719;
+
+    --lavender-bg: #c9b9ca;
+    --silver: #d8d4da;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #FFEDE6;
+    background-color: var(--lavender-bg);
+    color: var(--silver);
+    font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+    background-color: var(--lavender-bg);
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-family: 'UnifrakturMaguntia', serif;
+    font-size: clamp(3rem, 7vw, 5rem);
+    color: var(--black);
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #39303d;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 3px;
+}
+
+nav {
+    background-color: var(--black);
+    border-top: 1px solid var(--silver);
+    border-bottom: 1px solid var(--silver);
+}
+
+nav a {
+    color: var(--silver);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
+    color: var(--dusty-mauve);
+}
+
+main {
+    max-width: 1150px;
+    padding: 65px 0;
+}
+
+.hero {
+    background-color: var(--black);
+    border: 2px solid var(--silver);
+    outline: 1px solid var(--gray-plum);
+    outline-offset: 7px;
+    padding: 90px 35px;
+    position: relative;
+}
+
+.hero h2 {
+    font-family: 'UnifrakturMaguntia', serif;
+    font-size: clamp(3rem, 7vw, 5rem);
+    color: white;
+    line-height: 1.2;
+}
+
+.hero p {
+    color: var(--light-gray);
+    font-size: 1.2rem;
+}
+
+.eyebrow {
+    color: var(--dusty-mauve);
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 5px;
+} 
+
+.button {
+    background-color: transparent;
+    border: 1px solid var(--silver);
+    color: white;
+    letter-spacing: 3px;
+}
+
+.button:hover,
+.button:focus {
+    background-color: var(--dusty-mauve);
+    color: var(--black);
+    border-color: var(--dusty-mauve);
+}
+
+h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--warm-beige);
+}
+
+main h2 {
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+}
+
+.about-intro,
+.projects-intro,
+.resume-intro,
+.contact-intro,
+.skills,
+.resume-section,
+.future-projects {
+    background-color: var(--black);
+    border: 1px solid var(--gray-plum);
+    border-left: 3px solid var(--silver);
+}
+
+.introduction {
+    color: var(--black);
+}
+
+.introduction p {
+    color: var(--black);
+    font-size: 1.15rem;
+}
+
+.card,
+.contact-card {
+    background-color: var(--black);
+    border: 1px solid var(--silver);
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+.card:hover,
+.contact-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--dusty-mauve);
+    box-shadow: 0 8px 25px rgba(23, 23, 25, 0.2);
+}
+
+.card h3,
+.contact-card h3 {
+    font-family: 'UnifrakturMaguntia', serif;
+    color: var(--warm-beige);
+    font-size: 2rem;
+}
+
+.card p,
+.contact-card p {
+    color: var(--light-gray);
+}
+
+.project-card {
+    background-color: var(--black);
+    border: 1px solid var(--silver);
+    padding: 25px;
+}
+
+.project-card h3 {
+    font-family: 'UnifrakturMaguntia', serif;
+    color: white;
+    font-size: 2rem;
+}
+
+.project-category {
+    color: var(--dusty-mauve);
+    letter-spacing: 3px;
+}
+
+.resume-item h3 {
+    color: var(--warm-beige);
+}
+
+.resume-subtitle {
+    color: var(--dusty-mauve);
+}
+
+.contact-closing,
+.resume-links {
+    background-color: var(--muted-plum);
+    border: 1px solid var(--silver);
+}
+
+footer {
+    background-color: var(--black);
+    border-top: 2px solid var(--silver);
+    color: var(--light-gray);
+}
+
+.hero,
+.about-intro,
+.projects-intro,
+.resume-intro,
+.contact-intro {
+    position: relative;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+.card a,
+.contact-card a {
+    color: var(--dusty-mauve);
+}
+
+@media screen and (max-width: 767px) {
+
+    header h1 {
+        font-size: 3rem;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero h2 {
+        font-size: 2.8rem;
+    }
+
+    main {
+        width: 92%;
+        padding: 40px 0;
+    }
+
+    .card {
+        padding: 25px;
+    }
+}
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-intro {
+    background-color: var(--dark-charcoal);
+    padding: 35px;
+    border-left: 3px solid var(--dusty-mauve);
+}
+
+.about-intro h2 {
+    margin-bottom: 25px;
+}
+
+.about-intro p {
+    max-width: 800px;
+}
+
+.interests {
+    padding: 20px 0;
+}
+
+.skills {
+    background-color: var(--dark-charcoal);
+    padding: 35px;
+    border: 1px solid var(--gray-plum);
+}
+
+.skills ul {
+    padding-left: 25px;
+    margin-top: 20px;
+}
+
+.skills li {
+    color: var(--light-gray);
+    padding: 8px 0;
+}
+
+.skills li::marker {
+    color: var(--dusty-mauve);
+}
+
+.goals {
+    padding: 25px 10px;
+    border-top: 1px solid var(--gray-plum);
+}
+
+@media screen and (min-width: 768px) {
+
+    .about-intro {
+        padding: 55px;
+    }
+
+    .skills {
+        padding: 45px;
+    }
+
+}
+
+/* =================================
+   PROJECTS PAGE
+================================= */
+
+.projects-intro {
+    background-color: var(--dark-charcoal);
+    padding: 40px;
+    border-left: 3px solid var(--dusty-mauve);
+}
+
+.projects-intro h2 {
+    font-size: 2.5rem;
+}
+
+.featured-projects {
+    padding: 20px 0;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-card h3 {
+    margin-top: 10px;
+}
+
+.project-category {
+    color: var(--dusty-mauve);
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.project-tools {
+    color: var(--warm-beige);
+    font-size: 0.8rem;
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.project-card a {
+    margin-top: 15px;
+}
+
+
+.future-projects {
+    background-color: var(--dark-charcoal);
+    border: 1px solid var(--gray-plum);
+    padding: 35px;
+    margin-top: 20px;
+}
+
+
+@media screen and (min-width: 768px) {
+
+    .projects-intro {
+        padding: 60px;
+    }
+
+    .projects-intro h2 {
+        font-size: 3rem;
+    }
+
+    .future-projects {
+        padding: 50px;
+    }
+
+}
+
+/* =================================
+   RESUME PAGE
+================================= */
+
+.resume-intro {
+    background-color: var(--dark-charcoal);
+    border-left: 3px solid var(--dusty-mauve);
+    padding: 35px;
+}
+
+.resume-intro h2 {
+    font-size: 2.8rem;
+}
+
+.resume-intro h3 {
+    color: var(--dusty-mauve);
+    margin-bottom: 20px;
+}
+
+
+.resume-section {
+    background-color: var(--dark-charcoal);
+    border: 1px solid var(--gray-plum);
+    padding: 30px;
+}
+
+.resume-section h2 {
+    border-bottom: 1px solid var(--gray-plum);
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+.resume-item {
+    margin-bottom: 25px;
+}
+
+.resume-item h3 {
+    color: var(--warm-beige);
+}
+
+.resume-subtitle {
+    color: var(--dusty-mauve);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.resume-item ul {
+    padding-left: 25px;
+}
+
+.resume-item li {
+    color: var(--light-gray);
+    padding: 5px 0;
+}
+
+.resume-item li::marker {
+    color: var(--dusty-mauve);
+}
+
+
+.resume-links {
+    background-color: var(--muted-plum);
+    padding: 35px;
+    text-align: center;
+}
+
+.resume-links a {
+    display: inline-block;
+    color: var(--warm-beige);
+    text-decoration: none;
+    border-bottom: 1px solid var(--warm-beige);
+    margin: 10px;
+    padding: 5px;
+}
+
+.resume-links a:hover,
+.resume-links a:focus {
+    color: var(--light-gray);
+}
+
+@media screen and (min-width: 768px) {
+
+    .resume-intro {
+        padding: 55px;
+    }
+
+    .resume-section {
+        padding: 45px;
+    }
+
+    .resume-links {
+        padding: 50px;
+    }
+
+}
+/* =================================
+   CONTACT PAGE
+================================= */
+
+.contact-intro {
+    background-color: var(--dark-charcoal);
+    padding: 40px;
+    border-left: 3px solid var(--dusty-mauve);
+}
+
+.contact-intro h2 {
+    font-size: 2.8rem;
+}
+
+.contact-information {
+    padding: 20px 0;
+}
+
+.contact-card {
+    background-color: var(--dark-charcoal);
+    border: 1px solid var(--gray-plum);
+    padding: 30px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--dusty-mauve);
+}
+
+.contact-card h3 {
+    color: var(--warm-beige);
+}
+
+.contact-card a {
+    display: inline-block;
+    color: var(--warm-beige);
+    text-decoration: none;
+    border-bottom: 1px solid var(--dusty-mauve);
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.contact-card a:hover,
+.contact-card a:focus {
+    color: var(--dusty-mauve);
+}
+
+
+.contact-closing {
+    background-color: var(--muted-plum);
+    padding: 40px;
+    text-align: center;
+}
+
+.contact-closing h2 {
+    color: var(--warm-beige);
+}
+
+@media screen and (min-width: 768px) {
+
+    .contact-intro {
+        padding: 60px;
+    }
+
+    .contact-information {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .contact-information h2 {
+        grid-column: 1 / -1;
+    }
+
+    .contact-card {
+        margin-bottom: 0;
+    }
+
+    .contact-closing {
+        padding: 55px;
+    }
 }
